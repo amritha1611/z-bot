@@ -1,0 +1,6 @@
+openai
+flask
+whisper
+gtts
+langchain_chroma
+langchain_huggingface
