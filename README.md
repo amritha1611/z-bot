@@ -29,9 +29,10 @@ Z-Bot is a friendly AI chatbot designed for children, built with Flask and power
 
 ## Installation
 
-1. **Clone or download the project**:
+1. **Clone the repository**:
    ```bash
-   cd "C:\Users\Asus\Desktop\Code\Gen AI\Z-bot"
+   git clone https://github.com/amritha1611/z-bot.git
+   cd z-bot
    ```
 
 2. **Create and activate virtual environment**:
